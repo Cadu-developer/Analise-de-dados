@@ -1,4 +1,4 @@
-# 📊 de Análise de Dados — Brasil
+# 📊 Análise de Dados — Brasil
 
 Dashboards interativos feitos com **Python**, **Pandas**, **Plotly** e **Streamlit** para explorar indicadores Sociais e Geográficos.
 

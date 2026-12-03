@@ -18,7 +18,7 @@ streamlit run app.py
 - Tabela de variações em pontos percentuais.
 - Links de notícias e fotos de trabalhadores brasileiros.
 
-## Fontes dos materiais extras
+## Fontes dos materiais
 
 - PNAD Contínua: https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/07/ibge-divulga-resultados-da-pnad-continua-referentes-ao-trimestre-encerrado-em-junho-de-2026/
 - Novo Caged (04/11/2026): https://agenciagov.ebc.com.br/noticias/202611/brasil-gera-121-3-mil-empregos-formais-em-setembro-e-saldo-no-ano-chega-a-1-24-milhao-de-novos-postos-com-carteira-assinada

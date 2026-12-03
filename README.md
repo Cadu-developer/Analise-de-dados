@@ -30,7 +30,7 @@ Dashboards interativos feitos com **Python**, **Pandas**, **Plotly** e **Streaml
 cd Analise-Desemprego-Brasil/stream/
 
 # 2. Instale as bibliotecas
-pip install streamlit pandas plotly
+pip install -r requirements.txt
 
 # 3. Inicie o app
 streamlit run app.py

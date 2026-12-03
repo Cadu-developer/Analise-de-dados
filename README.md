@@ -1,6 +1,6 @@
 # 📊 Portfólio de Análise de Dados — Brasil
 
-Dashboards interativos feitos com **Python**, **Pandas**, **Plotly** e **Streamlit** para explorar indicadores dos estados brasileiros (2012 vs. 2026).
+Dashboards interativos feitos com **Python**, **Pandas**, **Plotly** e **Streamlit** para explorar indicadores Sociais e Geográficos (2012 vs. 2026).
 
 ---
 

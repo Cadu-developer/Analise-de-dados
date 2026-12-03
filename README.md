@@ -26,7 +26,7 @@ Dashboards interativos feitos com **Python**, **Pandas**, **Plotly** e **Streaml
 ## Como rodar localmente
 
 ```bash
-# 1. Entre na pasta do projeto
+# 1. Entre na pasta desejada
 cd Analise-Desemprego-Brasil/stream/
 
 # 2. Instale as bibliotecas

@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 from pathlib import Path
 
-PASTA = Path(__file__).resolve().parent  # planilhas ficam ao lado do app.py
+PASTA = Path(__file__).resolve().parent  
 
 st.set_page_config(page_title="Indicadores Sociais e Geográficos — Brasil", layout="wide")
 st.title("🗺️ Indicadores Sociais e Geográficos do Brasil")
@@ -57,7 +57,7 @@ st.info(
     "com **indicadores sociais** (IDH, internet, alfabetização, saneamento e PIB per capita) em 2012 e 2026."
 )
 
-# KPIs principais (estilo st.columns + st.metric)
+# KPIs principais
 so_ano_atual = filtrado[filtrado["Ano"] == ano_mapa]
 col1, col2, col3, col4 = st.columns(4)
 col1.metric("UFs selecionadas", so_ano_atual["Sigla"].nunique())
@@ -124,7 +124,7 @@ with col_dir:
     fig2.update_layout(yaxis_range=[0, 105], height=430)
     st.plotly_chart(fig2, width="stretch")
 
-# Tabela comparativa de variações entre 2012 e 2026 (inspirada na seção 3 do código original)
+# Tabela comparativa de variações entre 2012 e 2026
 a = filtrado[filtrado["Ano"] == 2012][["Sigla", "Estado", "Região", "Área (km²)", indicador]].rename(
     columns={indicador: f"{indicador} (2012)"}
 )

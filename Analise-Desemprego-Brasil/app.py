@@ -3,8 +3,7 @@ import pandas as pd
 import plotly.express as px
 from pathlib import Path
 
-PASTA = Path(__file__).resolve().parent  # planilhas ficam ao lado do app.py
-
+PASTA = Path(__file__).resolve().parent 
 st.set_page_config(page_title="Trabalho e Desocupação", layout="wide")
 st.title("📊 Trabalho e População Desocupada")
 st.write("Comparação entre o 1º trimestre de 2012 e o 1º trimestre de 2026, por estado e sexo.")

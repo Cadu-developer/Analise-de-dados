@@ -3,7 +3,7 @@ import pandas as pd
 import plotly.express as px
 from pathlib import Path
 
-PASTA = Path(__file__).resolve().parent  # planilhas ficam ao lado do app.py
+PASTA = Path(__file__).resolve().parent 
 
 st.set_page_config(page_title="Desmatamento e Incêndios nos Biomas", layout="wide")
 st.title("🌳🔥 Desmatamento e Focos de Incêndio nos Biomas")
